@@ -5,5 +5,5 @@ jobs:
   darbas:
     runs-on: ubuntu-latest      
     steps:
-      - run: whoami && pwd && ls -la 
+      - run: whoami pwd ls -la 
 
