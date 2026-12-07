@@ -1,4 +1,4 @@
-name: uzdotys
+name: info
 on: push
 
 jobs:
