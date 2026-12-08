@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       -uses: actions/checkout
-      -run: ./failai/uzdotys/task1.sh
+      - run: ./failai/uzdotys/task1.sh
