@@ -1,14 +1,10 @@
 #!/bin/bash
 
-
 git status
 
 answer=()
 read -p "COUNTINUE ? y/n: " input
-
 answer=$input
-
-echo $answer
 
 if [[ $answer == y ]]; then
 	read -p "ENTER COMMIT MESSAGE: " commiting
