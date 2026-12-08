@@ -12,7 +12,7 @@ jobs:
     steps:
       - run: echo "ttest 2"
   test3:
-    needs: [test2
+    needs: [test2]
     runs-on: ubuntu latest
     steps:
       - run: echo "test 3"
