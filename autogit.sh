@@ -1,9 +1,14 @@
 #!/bin/bash
 
-git status
 
 answer=()
-read -p "COUNTINUE ? y/n: " input
+git status
+if [[ $(git status --porcelain) == -z ]]; then
+	echo "EVERYTHING IS UP-TO DATE"
+	exit 0
+else
+	read -p "COUNTINUE ? y/n: " input
+fi
 answer=$input
 
 if [[ $answer == y ]]; then
