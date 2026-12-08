@@ -1,0 +1,16 @@
+name: info
+on: push
+
+jobs:
+  task1:
+    runs-on: ubuntu-latest      
+    steps:
+      - run:
+  task2:
+    runs-on: ubuntu-latest
+    steps:
+    -run: echo "task 2"; exit 1
+  task3:
+    runs-on: ubuntu latest
+    steps:
+    -run: echo "task 3"
