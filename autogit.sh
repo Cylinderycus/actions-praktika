@@ -12,7 +12,7 @@ if [[ $answer == y ]]; then
 	git commit -m "$commiting"
 	read -p "PROCEED PUSHING ? y/n:" cont
 	if [[ $cont == y ]]; then
-		git push:
+		git push
 		exit 0 
 	else
 		echo "ABORTING"
