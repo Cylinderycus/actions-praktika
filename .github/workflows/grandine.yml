@@ -5,7 +5,7 @@ jobs:
   test1:
     runs-on: ubuntu-latest      
     steps:
-      - run: echo "test1
+      - run: echo "test1"
   test2:
     needs: [test1]
     runs-on: ubuntu-latest
