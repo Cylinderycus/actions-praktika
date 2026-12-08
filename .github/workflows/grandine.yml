@@ -1,0 +1,28 @@
+name: info
+on: push
+
+jobs:
+  test1:
+    runs-on: ubuntu-latest      
+    steps:
+      - run: echo "test1
+  test2:
+    needs: [test1]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ttest 2"
+  test3:
+    needs: [test2
+    runs-on: ubuntu latest
+    steps:
+      - run: echo "test 3"
+  diegimas:
+    needs: [test3]
+    runs-on: ubuntu latest
+    steps:
+      - run: echo "idiegta"
+  surinkimas:
+    needs: [diegimas]
+    runs-on: ubuntu latest
+    steps:
+      - run: echo "surinkimas"
