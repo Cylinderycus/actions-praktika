@@ -15,5 +15,6 @@ jobs:
   deploy:
     depends: [prekes_test, vaisiai_test]
     runs-on: ubuntu-latest
+    steps:
       - run: echo "deploy"
   
