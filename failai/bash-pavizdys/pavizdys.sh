@@ -2,8 +2,8 @@
 
 if [[ -f "../../README.md" ]]; then
 	echo "aplankalas yra" 
-	exit 0
+	exit 1
 else 
 	echo "aplank nera"
-	exit 1
+	exit 0
 fi
