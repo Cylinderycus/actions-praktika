@@ -7,3 +7,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: ./failai/uzdotys/task1.sh
+  task1:
+    run-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: ./failai/uzdotys/task1.sh
+        working-directory: failai 
