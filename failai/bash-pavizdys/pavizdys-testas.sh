@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source ./pavizdys.sh 
+source ./failai/bash-pavizdys/pavizdys.sh 
 
 
 if [[ $? -eq 0 ]];then
