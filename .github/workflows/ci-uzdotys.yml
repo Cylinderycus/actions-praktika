@@ -12,5 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: ./failai/uzdotys/prekes/prekes-testas.sh
-
+  deploy:
+    depends: [prekes_test, vaisiai_test]
+    runs-on: ubuntu-latest
+      - run: echo "deploy"
   
