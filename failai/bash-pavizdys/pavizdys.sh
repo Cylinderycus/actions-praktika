@@ -1,6 +1,6 @@
 #!/bin/bash
 
-if [[ -f "../../README.md" ]]; then
+if [[ -f "/README.md" ]]; then
 	echo "aplankalas yra" 
 	exit 0
 else 
