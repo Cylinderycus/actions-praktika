@@ -6,3 +6,5 @@ send nudes
 else
     send nudes
 fi
+
+thanks for reading 
