@@ -1,4 +1,4 @@
-name: skriptas
+name: ci-uzdotys
 on: push
 
 jobs:
