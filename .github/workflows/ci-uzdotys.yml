@@ -1,0 +1,17 @@
+name: skriptas
+on: push
+
+jobs:
+  vaisiai_test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: ./failai/uzdotys/vaisiai/vaisiai-testas.sh
+  prekes_test:
+    run-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: ./failai/uzdotys/prekes/prekes-testas.sh
+      working-directory: failai 
+
+  
