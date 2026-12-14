@@ -5,9 +5,9 @@ jobs:
   testas:
     runs-on: ubuntu-latest
     steps:
-      - name: load repo files
+      - name: "load repo files"
       - uses: actions/checkout@v6
 
-      - name: launch test 
+      - name: "launch test" 
       - run: ./failai/https-test.sh
         working-directory: failai
