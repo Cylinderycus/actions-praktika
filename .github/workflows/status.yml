@@ -1,0 +1,10 @@
+name: https status check
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: ./failai/https-test.sh
+        working-directory: failai
