@@ -1,0 +1,12 @@
+name: HTTP statuso patikra
+on: push
+
+jobs:
+  testas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Užkrauna repozitorijos failus
+        uses: actions/checkout@v6
+      - name: Leidžiam testa
+        run: ./vaisiai/vaisiai-testas.sh
+        working-directory: failai/uzdotys/vaisiai/
